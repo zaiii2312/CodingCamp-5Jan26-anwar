@@ -1,25 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Todo List - Anwar</title>
 
     <!-- CSS External -->
-    <link rel="stylesheet" href="css\styles.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <!-- Header Content -->
-    <header></header>
 
-    <!-- Main Content -->
-    <main></main>
+<!DOCTYPE html>
+<html lang="en">
 
-    <!-- Footer Content -->
-    <footer></footer>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Anwar</title>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-900 text-slate-100">
+
+    <!-- Header -->
+    <header class="text-center mb-6">
+        <h1 class="text-3xl font-bold">Todo List Website - Anwar</h1>
+        <p class="text-slate-400 text-sm">Simple Todo App with Tailwind</p>
+    </header>
+
+    <!-- Main -->
+    <main class="bg-slate-800 p-6 rounded-xl w-[420px] mx-auto shadow-lg">
+
+        <!-- Form Section -->
+        <section class="flex gap-2 mb-4">
+            <input id="todo-input" type="text" placeholder="Enter todo..."
+                class="flex-1 px-3 py-2 rounded bg-slate-700 outline-none">
+
+            <input id="todo-date" type="date"
+                class="px-3 py-2 rounded bg-slate-700 outline-none">
 
 
-    <!-- JS External -->
+        </section>
+
+        <!-- Add Todo Section -->
+        <section class="flex justify-between mb-4">
+            <button onclick="addTodo()"
+                class="bg-blue-500 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded"
+                type="button">Add
+                Todo</button>
+        </section>
+
+        <!-- Action Section -->
+        <section class="flex justify-between mb-4">
+            <button onclick="setFilter('all')" class="bg-slate-600 px-3 py-1 rounded">All</button>
+            <button onclick="setFilter('pending')" class="bg-yellow-500 px-3 py-1 rounded">Pending</button>
+            <button onclick="setFilter('done')" class="bg-green-600 px-3 py-1 rounded">Done</button>
+            <button onclick="removeAllTodo()" class="bg-red-500 px-3 py-1 rounded">Clear All</button>
+        </section>
+
+        <!-- Todo List -->
+        <section>
+            <ul id="todo-list" class="space-y-2">
+                <li class="text-center text-slate-400">No todos available</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center text-slate-400 mt-6">
+        © 2026 Anwar's Todo List
+    </footer>
+
+    <!-- JS -->
     <script src="js/script.js"></script>
 </body>
 </html>
